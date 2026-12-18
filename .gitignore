@@ -1,0 +1,9 @@
+*.apk
+local.properties
+.gradle/
+build/
+app/build/
+app/src/main/assets/default_sources.m3u
+app/src/main/assets/source_config.json
+*.jks
+*.keystore
