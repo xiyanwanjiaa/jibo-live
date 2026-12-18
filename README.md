@@ -5,13 +5,18 @@
 线路并行竞速起播、好线路记忆、慢线降权、首帧超时自动切线；
 源自动更新/测活/失效切换，失败明说。老人零维护，大字极简。
 
+![设置](docs/intro-1-settings.svg)
+![频道](docs/intro-2-channels.svg)
+![设置-网络](docs/intro-3-settings-network.svg)
+![设置-更新](docs/intro-4-settings-update.svg)
+
 > 本仓库只开源代码，不内置、不分发任何直播源清单。
 > 安装包内带保底清单开箱即看；自行构建请按
 > `app/src/main/assets/source_config.example.json` 配置你自己的订阅。
 
 戏言玩家 与 Muse 好大儿 共同制作。GPLv3 开源。
 
-## 鸣谢（参考了就贴链接，只学方法形态，代码自己写）
+## 鸣谢
 - amygoTV/MyTV（源自动维护流水线）https://github.com/amygoTV/MyTV
 - CCSH/IPTV https://github.com/CCSH/IPTV
 - vbskycn/iptv、zzgpy1/ITV（自动维护上游）
